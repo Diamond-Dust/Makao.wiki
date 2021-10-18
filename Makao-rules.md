@@ -5,7 +5,7 @@ There are four players. Every player is dealt five cards. A non-functional card 
 ### What can be placed on stack
 To place a card on the stack, thrown card must match the top card of the stack. Matching means the two cards have the same suit or rank.
 
-If a functional card was the last thrown, it may have an effect on what you are able to throw on the stack. Drawing cards forbid you from placing non-drawing cards until someone draws. Jacks force you to play a named (`desiredRank`) card unless someone plays a Jack on top of it or the player who threw it plays again. Aces change the suit.
+If a functional card was the last thrown, it may have an effect on what you are able to throw on the stack. Drawing cards forbid you from placing non-drawing cards until someone draws. Jacks force you to play a named (`desiredRank`) card unless someone plays a Jack on top of it or the player who threw it plays again. Aces change the suit (`desiredSuit`).
 ### Throwing more than one card at once
 If you have more than one card of the same rank on hand, you may place any number of them on the stack at once. Bottom of the thrown cards must match the top card of the stack.
 ### Functional cards
